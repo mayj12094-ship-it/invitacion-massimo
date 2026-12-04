@@ -1,0 +1,12 @@
+Imágenes de la invitación (fondo transparente). Para cambiar una, sube otra con el mismo nombre:
+
+tarjeta-plim-plim.webp    Tarjeta inicial (se toca para abrir)
+portada-plim-plim.webp    Portada, protagonista
+portada-amigo.webp        Portada, amigo a la izquierda
+alegria-grupo.webp        ¡Un año de alegría!
+festejar-plim-plim.webp   ¡Es hora de festejar! (frente a la carpa)
+lugar-amigo-1.webp        Lugar de la fiesta, izquierda
+lugar-amigo-2.webp        Lugar de la fiesta, derecha
+despedida-grupo.webp      Despedida
+
+También acepta .gif y .png con el mismo nombre (borra el .webp de ese espacio para que use el nuevo).
