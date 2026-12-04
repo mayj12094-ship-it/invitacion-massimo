@@ -106,3 +106,42 @@ export const IconoImagen = (p) => (
     <path d="m20.5 16-4.5-4.5L7 19.5" />
   </svg>
 )
+
+export const IconoKit = (p) => (
+  <svg {...base} {...p}>
+    <path d="M5 8.5h14l-1.2 11a1.6 1.6 0 0 1-1.6 1.5H7.8a1.6 1.6 0 0 1-1.6-1.5z" />
+    <path d="M9 8.5V7a3 3 0 0 1 6 0v1.5" />
+    <path d="m12 11.6.9 1.9 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3z" fill="currentColor" strokeWidth="1" />
+  </svg>
+)
+
+export const IconoPintura = (p) => (
+  <svg {...base} {...p}>
+    <path d="M12 3.5c-4.9 0-8.5 3.6-8.5 8 0 4.6 3.6 8.5 8.1 8.5 1.1 0 1.7-.7 1.7-1.5 0-.5-.2-.8-.5-1.1-.3-.3-.4-.7-.4-1 0-.9.7-1.5 1.6-1.5h1.8c2.6 0 4.7-2 4.7-4.6 0-3.9-3.8-6.8-8.5-6.8z" />
+    <circle cx="8" cy="11" r="1.2" fill="currentColor" />
+    <circle cx="11" cy="7.6" r="1.2" fill="currentColor" />
+    <circle cx="15.2" cy="8.4" r="1.2" fill="currentColor" />
+  </svg>
+)
+
+export const IconoShow = (p) => (
+  <svg {...base} {...p}>
+    <path d="M3.5 20.5h17M5.5 20.5V12L12 4.5l6.5 7.5v8.5" />
+    <path d="M12 4.5V2.5l2.5 1-2.5 1" />
+    <path d="M10 20.5v-3.2a2 2 0 0 1 4 0v3.2" />
+  </svg>
+)
+
+export const IconoSorpresa = (p) => (
+  <svg {...base} {...p}>
+    <rect x="4" y="11" width="16" height="9.5" rx="1.5" />
+    <rect x="3" y="7.5" width="18" height="3.5" rx="1" />
+    <path d="M12 7.5v13M12 7.5c-1.3-3-4.8-3.3-4.8-1.2 0 1.4 2.6 1.2 4.8 1.2zm0 0c1.3-3 4.8-3.3 4.8-1.2 0 1.4-2.6 1.2-4.8 1.2z" />
+  </svg>
+)
+
+export const IconoEstrella = (p) => (
+  <svg {...base} {...p}>
+    <path d="m12 3.5 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" />
+  </svg>
+)

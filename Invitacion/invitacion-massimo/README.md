@@ -6,7 +6,7 @@ Tecnologías: React 19, Vite, Tailwind CSS 4, Framer Motion y canvas-confetti.
 
 ## 1. Datos editables
 
-Todo está en **`src/config.js`**: nombre, fecha y hora (`2026-12-20T18:00:00-05:00`, America/Lima), dirección, enlace de Google Maps, todos los textos, música, imágenes, colores y la vista previa para WhatsApp. No hace falta tocar los componentes.
+Todo está en **`src/config.js`**: nombre, fecha y hora (`2026-12-20T17:00:00-05:00`, America/Lima), dirección, enlace de Google Maps, todos los textos, música, imágenes, colores y la vista previa para WhatsApp. No hace falta tocar los componentes.
 
 ## 2. Imágenes de Plim Plim y sus amigos
 
@@ -72,16 +72,17 @@ En `npm run dev` la confirmación mostrará el aviso de error porque la función
 
 ## 7. Qué hace cada parte
 
-- **Cuenta regresiva:** calcula en cada segundo la diferencia entre la hora del celular y el 20/12/2026 6:00 p. m. (Lima); al llegar se detiene en cero y muestra «¡Llegó el gran día!».
+- **Cuenta regresiva:** calcula en cada segundo la diferencia entre la hora del celular y el 20/12/2026 5:00 p. m. (Lima); al llegar se detiene en cero y muestra «¡Llegó el gran día!».
 - **Agregar al calendario:** Google Calendar (Android, computadora o cualquier celular), calendario del iPhone y archivo `.ics` para Outlook, Samsung y otros. El evento no tiene hora de fin porque no está confirmada; si la defines, agrégala en `evento.fin`.
 - **Google Maps:** abre exactamente https://maps.app.goo.gl/UsuhWVYTv7N9W33G7.
+- **Itinerario:** las actividades y sus horas se editan en `config.js` → `textos.itinerario.actividades`.
 - **Confirmación:** solo nombre y una de dos opciones; guarda nombre, respuesta y fecha y hora de registro.
 
 ## Estructura
 
 ```
 src/config.js                 ← datos editables
-src/components/secciones/     ← las 9 partes de la invitación (en orden)
+src/components/secciones/     ← las 10 partes de la invitación (en orden)
 src/components/decoracion/    ← ilustraciones propias en SVG (carpa, banderines, globos, nubes, pasto…)
 src/components/ui/            ← nombre, espacios de imagen, títulos, íconos
 src/lib/                      ← cuenta regresiva, calendario (.ics), música, confirmaciones, confeti

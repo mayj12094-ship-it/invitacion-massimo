@@ -8,6 +8,7 @@ import CuentaRegresiva from './components/secciones/CuentaRegresiva.jsx'
 import FechaHora from './components/secciones/FechaHora.jsx'
 import Calendario from './components/secciones/Calendario.jsx'
 import Lugar from './components/secciones/Lugar.jsx'
+import Itinerario from './components/secciones/Itinerario.jsx'
 import Confirmacion from './components/secciones/Confirmacion.jsx'
 import Despedida from './components/secciones/Despedida.jsx'
 import { useMusica } from './lib/musica.js'
@@ -50,6 +51,7 @@ export default function App() {
           <FechaHora />
           <Calendario />
           <Lugar />
+          <Itinerario />
           <Confirmacion />
           <Despedida />
         </motion.main>

@@ -21,13 +21,13 @@ const config = {
   evento: {
     // Inicio exacto con la zona horaria de Lima (UTC-5).
     // La cuenta regresiva, el calendario y el archivo .ics salen de aquí.
-    inicio: '2026-12-20T18:00:00-05:00',
+    inicio: '2026-12-20T17:00:00-05:00',
     // Hora de finalización: null mientras no esté confirmada.
     // Si la confirmas, usa el mismo formato, por ejemplo '2026-12-20T21:00:00-05:00'.
     fin: null,
     zonaHoraria: 'America/Lima',
     fechaTexto: 'Domingo 20 de diciembre de 2026',
-    horaTexto: '6:00 p. m.',
+    horaTexto: '5:00 p. m.',
     // Meses visibles en el calendario (año-mes). Se abre en el mes del evento.
     mesesCalendario: ['2026-11', '2026-12'],
     // Datos del evento que se guarda en el calendario del celular.
@@ -81,6 +81,16 @@ const config = {
     lugar: {
       titulo: 'Lugar de la fiesta',
       boton: 'Ver en Google Maps',
+    },
+    itinerario: {
+      titulo: 'Itinerario',
+      // Cada actividad: hora, texto e ícono (kit, pintura, show, sorpresa, estrella).
+      actividades: [
+        { hora: '5:00 p. m.', texto: 'Entrega de kit de bienvenida y premio por puntualidad', icono: 'kit' },
+        { hora: '5:30 p. m.', texto: 'Caritas pintadas', icono: 'pintura' },
+        { hora: '6:30 p. m.', texto: 'Show infantil', icono: 'show' },
+        { hora: '8:30 p. m.', texto: 'Entrega de sorpresas', icono: 'sorpresa' },
+      ],
     },
     confirmacion: {
       titulo: '¿Vienes a mi fiesta?',
@@ -168,6 +178,13 @@ const config = {
         nombre: 'Amigo de Plim Plim',
         uso: 'Lugar de la fiesta: derecha',
       },
+      itinerario: {
+        archivo: 'itinerario-grupo.webp',
+        ancho: 1100,
+        alto: 1030,
+        nombre: 'Plim Plim y sus amigos',
+        uso: 'Itinerario',
+      },
       despedida: {
         archivo: 'despedida-grupo.webp',
         ancho: 1299,
@@ -218,7 +235,7 @@ const config = {
     titulo: 'Mi primer añito · Massimo',
     tituloCompartir: '¡Massimo cumple su primer añito!',
     descripcion:
-      'Domingo 20 de diciembre de 2026 · 6:00 p. m. · La Molina. ¡Celebra junto a Plim Plim!',
+      'Domingo 20 de diciembre de 2026 · 5:00 p. m. · La Molina. ¡Celebra junto a Plim Plim!',
     imagenVistaPrevia: 'og-imagen.jpg',
     // Dirección final del sitio (opcional). En Vercel se detecta automáticamente.
     url: '',
