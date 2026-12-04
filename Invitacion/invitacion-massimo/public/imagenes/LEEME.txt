@@ -1,12 +1,12 @@
-Coloca aquí los PNG de Plim Plim y sus amigos (fondo transparente) con estos nombres:
+Imágenes de la invitación (fondo transparente). Para cambiar una, sube otra con el mismo nombre:
 
-tarjeta-plim-plim.png    900 x 1100 px   Tarjeta inicial (se toca para abrir)
-portada-plim-plim.png    1000 x 1250 px  Portada, protagonista
-portada-amigo.png        600 x 600 px    Portada, amigo acompañante (izquierda)
-alegria-grupo.png        1400 x 1000 px  ¡Un año de alegría! (grupo)
-festejar-plim-plim.png   900 x 1000 px   ¡Es hora de festejar! (junto a la carpa)
-lugar-amigo-1.png        700 x 800 px    Lugar de la fiesta, izquierda
-lugar-amigo-2.png        700 x 800 px    Lugar de la fiesta, derecha
-despedida-grupo.png      1400 x 1000 px  Despedida (grupo)
+tarjeta-plim-plim.webp    Tarjeta inicial (se toca para abrir)
+portada-plim-plim.webp    Portada, protagonista
+portada-amigo.webp        Portada, amigo a la izquierda
+alegria-grupo.webp        ¡Un año de alegría!
+festejar-plim-plim.webp   ¡Es hora de festejar! (frente a la carpa)
+lugar-amigo-1.webp        Lugar de la fiesta, izquierda
+lugar-amigo-2.webp        Lugar de la fiesta, derecha
+despedida-grupo.webp      Despedida
 
-Más detalles en README.md y en src/config.js.
+También acepta .gif y .png con el mismo nombre (borra el .webp de ese espacio para que use el nuevo).

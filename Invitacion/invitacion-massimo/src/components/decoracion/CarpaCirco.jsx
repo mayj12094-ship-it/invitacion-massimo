@@ -42,12 +42,12 @@ export default function CarpaCirco({ className = '', style }) {
           <stop offset="1" stopColor="#fff" stopOpacity="0" />
         </radialGradient>
         <linearGradient id={`${id}entrada`} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#0F1F44" />
+          <stop offset="0" stopColor={oscurecer(P.marino, 0.45)} />
           <stop offset="1" stopColor={P.marino} />
         </linearGradient>
         <linearGradient id={`${id}oro`} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#FFE08A" />
-          <stop offset="1" stopColor="#D9931F" />
+          <stop offset="0" stopColor="#FFE680" />
+          <stop offset="1" stopColor="#D9A000" />
         </linearGradient>
       </defs>
 
@@ -62,7 +62,7 @@ export default function CarpaCirco({ className = '', style }) {
       {/* Cuerpo a franjas */}
       <g clipPath={`url(#${id}c)`}>
         {Array.from({ length: 8 }, (_, i) => (
-          <rect key={i} x={52 + i * 27} y="140" width="27.5" height="130" fill={i % 2 ? '#FFF6E6' : P.rojo} />
+          <rect key={i} x={52 + i * 27} y="140" width="27.5" height="130" fill={i % 2 ? '#FFFFFF' : P.rojo} />
         ))}
         <rect x="52" y="140" width="216" height="130" fill={`url(#${id}cil)`} />
       </g>
@@ -72,13 +72,13 @@ export default function CarpaCirco({ className = '', style }) {
       <path d="M130 252V196Q160 158 190 196V252" fill="none" stroke={`url(#${id}oro)`} strokeWidth="4" />
       <path d="M130 252V196q8-14 20-20-10 32-3 76z" fill={oscurecer(P.rojo, 0.05)} />
       <path d="M190 252V196q-8-14-20-20 10 32 3 76z" fill={oscurecer(P.rojo, 0.05)} />
-      <circle cx="140.5" cy="215" r="3.4" fill="#F7C14A" />
-      <circle cx="179.5" cy="215" r="3.4" fill="#F7C14A" />
+      <circle cx="140.5" cy="215" r="3.4" fill="#FFCD00" />
+      <circle cx="179.5" cy="215" r="3.4" fill="#FFCD00" />
 
       {/* Techo a franjas que convergen en la punta */}
       <g clipPath={`url(#${id}t)`}>
         {cunias.map((d, k) => (
-          <path key={k} d={d} fill={k % 2 ? '#FFF6E6' : P.rojo} />
+          <path key={k} d={d} fill={k % 2 ? '#FFFFFF' : P.rojo} />
         ))}
         <path d={techo} fill={`url(#${id}brillo)`} />
       </g>
@@ -99,7 +99,7 @@ export default function CarpaCirco({ className = '', style }) {
       {/* Mástil y bandera */}
       <path d="M160 40V9" stroke="#9B6B35" strokeWidth="3" strokeLinecap="round" />
       <path d="M161 10q11-5 23 1-12 4-23 12z" fill={P.rojo} />
-      <circle cx="160" cy="8" r="3.6" fill="#F7C14A" />
+      <circle cx="160" cy="8" r="3.6" fill="#FFCD00" />
     </svg>
   )
 }

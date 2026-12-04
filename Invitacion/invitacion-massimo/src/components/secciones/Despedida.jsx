@@ -36,7 +36,7 @@ export default function Despedida() {
           <Pasto />
         </div>
         <div className="despedida__grupo">
-          <Personaje espacio="despedida" animacion="flotar-suave" />
+          <Personaje espacio="despedida" animacion="flotar-suave" llenar />
         </div>
       </div>
 

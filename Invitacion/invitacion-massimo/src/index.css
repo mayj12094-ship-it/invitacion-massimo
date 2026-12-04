@@ -12,21 +12,33 @@
   --font-titulo: "Fredoka", "Nunito", ui-rounded, system-ui, sans-serif;
   --font-cuerpo: "Nunito", ui-rounded, system-ui, sans-serif;
   --font-nombre: "Coiny", "Fredoka", ui-rounded, system-ui, sans-serif;
-  --color-crema: #fff6e3;
-  --color-rojo: #e8443a;
-  --color-rojo-oscuro: #b92f27;
-  --color-marino: #213a6b;
-  --color-azul: #2f80d9;
-  --color-celeste: #58c1f0;
-  --color-amarillo: #ffc93c;
-  --color-naranja: #ff8a3d;
-  --color-verde: #5db84a;
+  --color-crema: #fff8d6;
+  --color-rojo: #e62325;
+  --color-rojo-oscuro: #b0161a;
+  --color-marino: #0b4677;
+  --color-azul: #0088ce;
+  --color-celeste: #5bc2e7;
+  --color-amarillo: #ffcd00;
+  --color-naranja: #ff7a00;
+  --color-verde: #4caf50;
+  --color-verde-claro: #8bc34a;
+  --color-rosa: #e91e63;
+  --color-rosa-claro: #f48fb1;
+  --color-morado: #8e44ad;
+  --color-lila: #ba68c8;
+  --color-cafe: #8d5524;
+  --color-piel: #ffe0bd;
+  --color-fondo-celeste: #ddf3fc;
+  --color-fondo-amarillo: #fff8d6;
+  --color-fondo-rosa: #fce4ec;
+  --color-fondo-verde: #e8f5e9;
+  --color-fondo-lila: #f3e5f5;
 }
 
 /* ---------- Base ---------- */
 :root {
   color-scheme: light;
-  --sombra-suave: 0 12px 32px rgba(33, 58, 107, 0.13), 0 2px 0 rgba(33, 58, 107, 0.05);
+  --sombra-suave: 0 12px 32px rgba(11, 70, 119, 0.13), 0 2px 0 rgba(11, 70, 119, 0.05);
 }
 html {
   -webkit-text-size-adjust: 100%;
@@ -38,7 +50,7 @@ html.bloqueado body {
 }
 body {
   margin: 0;
-  background: #f8e2c2;
+  background: var(--color-fondo-amarillo);
   color: var(--color-marino);
   font-family: var(--font-cuerpo);
   font-weight: 600;
@@ -69,8 +81,8 @@ svg {
 .fondo-escritorio {
   min-height: 100svh;
   background:
-    radial-gradient(120% 60% at 50% 0%, rgba(255, 246, 227, 0.9), rgba(255, 246, 227, 0) 70%),
-    repeating-linear-gradient(90deg, #f6d6b4 0 48px, #fdebd2 48px 96px);
+    radial-gradient(120% 60% at 50% 0%, rgba(255, 248, 214, 0.9), rgba(255, 248, 214, 0) 70%),
+    repeating-linear-gradient(90deg, #ffefa6 0 48px, var(--color-fondo-amarillo) 48px 96px);
 }
 .invitacion {
   position: relative;
@@ -82,8 +94,8 @@ svg {
 @media (min-width: 520px) {
   .invitacion {
     box-shadow:
-      0 0 0 1px rgba(33, 58, 107, 0.06),
-      0 30px 90px rgba(33, 58, 107, 0.25);
+      0 0 0 1px rgba(11, 70, 119, 0.06),
+      0 30px 90px rgba(11, 70, 119, 0.25);
   }
 }
 
@@ -117,8 +129,8 @@ svg {
   color: var(--color-rojo);
   text-wrap: balance;
   text-shadow:
-    0 3px 0 rgba(185, 47, 39, 0.16),
-    0 0 18px rgba(255, 246, 227, 0.9);
+    0 3px 0 rgba(176, 22, 26, 0.16),
+    0 0 18px rgba(255, 255, 255, 0.85);
 }
 .texto-cuerpo {
   max-width: 31ch;
@@ -153,7 +165,7 @@ svg {
   paint-order: stroke fill;
   text-shadow:
     0 0.075em 0 var(--color-marino),
-    0 0.16em 0.16em rgba(33, 58, 107, 0.22);
+    0 0.16em 0.16em rgba(11, 70, 119, 0.22);
   transform: rotate(var(--r));
   animation: letra-ola 3.4s ease-in-out infinite;
   margin-inline: -0.012em;
@@ -191,10 +203,14 @@ svg {
   transition: opacity 0.45s ease;
   user-select: none;
   -webkit-user-drag: none;
-  filter: drop-shadow(0 8px 10px rgba(33, 58, 107, 0.16));
+  filter: drop-shadow(0 8px 10px rgba(11, 70, 119, 0.16));
 }
 .personaje__img.is-lista {
   opacity: 1;
+}
+/* Los GIF ya se mueven solos: sin sombra calculada en cada cuadro (más fluido en celulares). */
+.personaje__img--gif {
+  filter: none;
 }
 .personaje__sombra {
   position: absolute;
@@ -215,7 +231,7 @@ svg {
   justify-content: center;
   gap: 3px;
   padding: 10px;
-  border: 2.5px dashed rgba(33, 58, 107, 0.4);
+  border: 2.5px dashed rgba(11, 70, 119, 0.4);
   border-radius: 26px;
   background: repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.86) 0 10px, rgba(255, 255, 255, 0.66) 10px 20px);
   color: var(--color-marino);
@@ -391,7 +407,7 @@ svg {
   padding: 14px 30px;
   border: 0;
   border-radius: 999px;
-  background: linear-gradient(180deg, #f6625a, var(--color-rojo));
+  background: linear-gradient(180deg, color-mix(in srgb, var(--color-rojo), #fff 16%), var(--color-rojo));
   color: #fff;
   font-family: var(--font-titulo);
   font-weight: 600;
@@ -401,7 +417,7 @@ svg {
   cursor: pointer;
   box-shadow:
     0 5px 0 var(--color-rojo-oscuro),
-    0 14px 24px rgba(185, 47, 39, 0.28);
+    0 14px 24px rgba(176, 22, 26, 0.28);
   transition:
     transform 0.15s ease,
     box-shadow 0.15s ease,
@@ -414,7 +430,7 @@ svg {
   transform: translateY(4px);
   box-shadow:
     0 1px 0 var(--color-rojo-oscuro),
-    0 6px 12px rgba(185, 47, 39, 0.25);
+    0 6px 12px rgba(176, 22, 26, 0.25);
 }
 .boton-pildora:disabled {
   cursor: progress;
@@ -433,7 +449,7 @@ svg {
   display: inline-block;
   padding: 10px 22px 11px;
   border-radius: 8px;
-  background: linear-gradient(180deg, #f6625a, var(--color-rojo));
+  background: linear-gradient(180deg, color-mix(in srgb, var(--color-rojo), #fff 16%), var(--color-rojo));
   color: #fff;
   font-family: var(--font-titulo);
   font-weight: 600;
@@ -470,7 +486,7 @@ svg {
   overflow-x: hidden;
   overflow-y: auto;
   overscroll-behavior: contain;
-  background: radial-gradient(110% 70% at 50% 34%, #fffbf1 0%, var(--color-crema) 55%, #fbe5bf 100%);
+  background: radial-gradient(110% 70% at 50% 34%, #fffdf2 0%, var(--color-fondo-amarillo) 55%, #ffeca0 100%);
 }
 .tarjeta-inicial__contenido {
   position: relative;
@@ -499,7 +515,7 @@ svg {
   font-weight: 700;
   font-size: clamp(24px, 7vw, 30px);
   color: var(--color-rojo);
-  text-shadow: 0 2px 0 rgba(185, 47, 39, 0.15);
+  text-shadow: 0 2px 0 rgba(176, 22, 26, 0.15);
 }
 .tarjeta-inicial__boton {
   position: relative;
@@ -522,8 +538,8 @@ svg {
   position: relative;
   z-index: 6;
   display: block;
-  width: 52%;
-  margin-top: -27%;
+  width: 62%;
+  margin-top: -30%;
 }
 .tarjeta-inicial__indicacion {
   display: inline-flex;
@@ -533,7 +549,7 @@ svg {
   padding: 8px 16px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.85);
-  box-shadow: 0 4px 14px rgba(33, 58, 107, 0.12);
+  box-shadow: 0 4px 14px rgba(11, 70, 119, 0.12);
   font-weight: 800;
   font-size: 15px;
   color: var(--color-marino);
@@ -547,20 +563,32 @@ svg {
 }
 @keyframes toque {
   0% {
-    box-shadow: 0 0 0 0 rgba(232, 68, 58, 0.55);
+    box-shadow: 0 0 0 0 rgba(230, 35, 37, 0.55);
   }
   100% {
-    box-shadow: 0 0 0 13px rgba(232, 68, 58, 0);
+    box-shadow: 0 0 0 13px rgba(230, 35, 37, 0);
   }
+}
+.tarjeta-inicial__escenario {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  max-width: 560px;
+  margin: 0 auto;
+  pointer-events: none;
 }
 .tarjeta-inicial__suelo {
   position: absolute;
-  left: 50%;
+  left: 0;
+  right: 0;
   bottom: 0;
-  z-index: 1;
-  width: min(100%, 560px);
-  transform: translateX(-50%);
   pointer-events: none;
+}
+@media (min-width: 600px) {
+  .tarjeta-inicial__suelo {
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+  }
 }
 
 /* Sobre */
@@ -570,7 +598,7 @@ svg {
   width: 100%;
   aspect-ratio: 300 / 190;
   perspective: 1100px;
-  filter: drop-shadow(0 14px 18px rgba(33, 58, 107, 0.18));
+  filter: drop-shadow(0 14px 18px rgba(11, 70, 119, 0.18));
 }
 .sobre__interior {
   position: absolute;
@@ -579,7 +607,7 @@ svg {
   border-radius: 14px;
   background:
     linear-gradient(180deg, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0) 40%),
-    repeating-linear-gradient(90deg, #f25a4f 0 18px, #fff8ec 18px 36px);
+    repeating-linear-gradient(90deg, var(--color-rojo) 0 18px, #fff 18px 36px);
 }
 .sobre__carta {
   position: absolute;
@@ -598,8 +626,8 @@ svg {
     radial-gradient(circle at 82% 16%, var(--color-amarillo) 0 3px, transparent 3.6px),
     radial-gradient(circle at 74% 38%, var(--color-rojo) 0 2.6px, transparent 3.2px),
     radial-gradient(circle at 26% 44%, var(--color-verde) 0 2.6px, transparent 3.2px),
-    #fffdf7;
-  box-shadow: 0 4px 14px rgba(33, 58, 107, 0.16);
+    #fffef8;
+  box-shadow: 0 4px 14px rgba(11, 70, 119, 0.16);
 }
 .sobre__carta-estrella {
   position: absolute;
@@ -635,7 +663,7 @@ svg {
   width: 18%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #fff2bf, #f7c14a 52%, #c9861e);
+  background: radial-gradient(circle at 35% 30%, #fff6c2, var(--color-amarillo) 52%, #c99400);
   box-shadow:
     0 4px 10px rgba(0, 0, 0, 0.22),
     inset 0 0 0 3px rgba(255, 255, 255, 0.4);
@@ -654,7 +682,7 @@ svg {
   left: 0;
   z-index: 3 !important;
   width: 100%;
-  filter: drop-shadow(0 4px 6px rgba(33, 58, 107, 0.12));
+  filter: drop-shadow(0 4px 6px rgba(11, 70, 119, 0.12));
 }
 .portada__banderines {
   top: clamp(72px, 21vw, 98px);
@@ -663,6 +691,7 @@ svg {
   z-index: 2;
 }
 .portada__texto {
+  z-index: 3 !important;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -688,31 +717,35 @@ svg {
   font-size: clamp(38px, 11.4vw, 50px);
   line-height: 1.02;
   color: var(--color-rojo);
-  text-shadow: 0 3px 0 rgba(185, 47, 39, 0.18);
+  text-shadow: 0 3px 0 rgba(176, 22, 26, 0.18);
 }
 .portada__escena {
   position: relative;
   flex: 1 0 auto;
   min-height: clamp(310px, 50svh, 460px);
-  margin-top: 6px;
+  margin-top: 10px;
 }
+/* El arcoíris se ajusta al alto de la pantalla: nunca tapa el texto ni se sale de los bordes. */
 .portada__arcoiris {
+  --ancho-arco: min(92%, max(220px, calc((100svh - 400px) * 1.15)));
   position: absolute;
   left: 50%;
-  bottom: 30%;
-  width: 112%;
-  margin-left: -56%;
+  bottom: 24%;
+  width: var(--ancho-arco);
+  margin-left: calc(var(--ancho-arco) / -2);
   z-index: 0;
 }
 .portada__nube-arco {
   position: absolute;
-  bottom: -14px;
+  bottom: -12%;
+  width: 34%;
+  height: auto;
 }
 .portada__nube-arco--izq {
-  left: 2%;
+  left: -8%;
 }
 .portada__nube-arco--der {
-  right: 1%;
+  right: -8%;
 }
 .portada__pasto,
 .alegria__pasto,
@@ -738,7 +771,7 @@ svg {
   bottom: 9%;
   z-index: 3;
   height: 68%;
-  transform: translateX(-38%);
+  transform: translateX(-50%);
 }
 .portada__amigo {
   position: absolute;
@@ -749,12 +782,15 @@ svg {
 }
 .portada__plim .personaje,
 .portada__amigo .personaje,
-.alegria__grupo .personaje,
 .fecha__plim .personaje,
-.lugar__amigo .personaje,
-.despedida__grupo .personaje {
+.lugar__amigo .personaje {
   height: 100%;
   width: auto;
+}
+/* Los grupos ocupan toda su caja: la imagen se ajusta sin cortarse y queda centrada. */
+.personaje--llenar {
+  width: 100%;
+  height: 100%;
 }
 .portada__deslizar {
   position: absolute;
@@ -782,6 +818,26 @@ svg {
   cursor: pointer;
 }
 
+/* ---------- Fondos pastel por sección (paleta Plim Plim) ---------- */
+.portada {
+  background: var(--color-fondo-amarillo);
+}
+.alegria {
+  background: linear-gradient(180deg, var(--color-fondo-amarillo) 0, var(--color-fondo-rosa) 200px);
+}
+.fecha {
+  background: linear-gradient(180deg, var(--color-fondo-celeste) 0, var(--color-fondo-amarillo) 200px);
+}
+.calendario-seccion {
+  background: linear-gradient(180deg, var(--color-fondo-amarillo) 0, var(--color-fondo-verde) 200px);
+}
+.lugar {
+  background: linear-gradient(180deg, var(--color-fondo-verde) 0, var(--color-fondo-lila) 200px);
+}
+.despedida {
+  background: linear-gradient(180deg, var(--color-fondo-celeste) 0, var(--color-fondo-amarillo) 220px);
+}
+
 /* ---------- Un año de alegría ---------- */
 .alegria::before {
   content: "";
@@ -795,12 +851,12 @@ svg {
 }
 .alegria__escena {
   position: relative;
-  height: clamp(300px, 86vw, 400px);
+  height: clamp(250px, 72vw, 330px);
   margin: 18px -22px -60px;
 }
 .alegria__rayos {
   left: 50%;
-  top: 46%;
+  top: 62%;
   width: 150%;
   margin: -75% 0 0 -75%;
   aspect-ratio: 1;
@@ -808,15 +864,15 @@ svg {
 }
 .alegria__grupo {
   position: absolute;
-  left: 50%;
-  bottom: 10%;
+  left: 3%;
+  right: 3%;
+  bottom: 9%;
   z-index: 2;
-  height: 76%;
-  transform: translateX(-50%);
+  height: 78%;
 }
 .alegria__uno {
-  top: 4%;
-  right: 8%;
+  top: -16px;
+  right: 5%;
   z-index: 3;
 }
 
@@ -830,7 +886,7 @@ svg {
   z-index: 0;
   background:
     radial-gradient(70% 55% at 50% 55%, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0) 70%),
-    linear-gradient(180deg, var(--color-crema) 0%, #d6f0fc 22%, #c4e9fb 70%, var(--color-crema) 100%);
+    linear-gradient(180deg, var(--color-fondo-rosa) 0%, var(--color-fondo-celeste) 26%, #cdeefb 70%, var(--color-fondo-celeste) 100%);
 }
 .cuenta__globos {
   display: grid;
@@ -881,7 +937,7 @@ svg {
   padding: 4px 10px;
   border-radius: 999px;
   background: #fff;
-  box-shadow: 0 4px 12px rgba(33, 58, 107, 0.12);
+  box-shadow: 0 4px 12px rgba(11, 70, 119, 0.12);
   font-weight: 800;
   font-size: 13px;
   color: var(--color-marino);
@@ -907,23 +963,26 @@ svg {
 }
 .fecha__carpa {
   position: absolute;
-  left: 2%;
+  left: 0;
+  right: 0;
   bottom: 12%;
   z-index: 0;
-  width: 80%;
+  width: 86%;
+  margin: 0 auto;
 }
 .fecha__plim {
   position: absolute;
-  right: 6%;
-  bottom: 9%;
+  left: 50%;
+  bottom: 13%;
   z-index: 2;
-  height: 64%;
+  height: 62%;
+  transform: translateX(-50%);
 }
 .boleto-envoltura {
   max-width: 372px;
   margin: -30px auto 0;
   z-index: 3;
-  filter: drop-shadow(0 12px 18px rgba(33, 58, 107, 0.18)) drop-shadow(0 2px 0 rgba(33, 58, 107, 0.06));
+  filter: drop-shadow(0 12px 18px rgba(11, 70, 119, 0.18)) drop-shadow(0 2px 0 rgba(11, 70, 119, 0.06));
 }
 .boleto {
   display: grid;
@@ -940,7 +999,7 @@ svg {
 }
 .boleto__principal {
   padding: 22px 14px 18px 20px;
-  border-right: 2.5px dashed rgba(33, 58, 107, 0.22);
+  border-right: 2.5px dashed rgba(11, 70, 119, 0.22);
   text-align: left;
   background:
     repeating-linear-gradient(90deg, var(--color-rojo) 0 14px, #fff 14px 28px) top / 100% 8px no-repeat,
@@ -981,7 +1040,7 @@ svg {
   padding: 16px 8px;
   background:
     radial-gradient(circle at 50% 110%, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0) 60%),
-    linear-gradient(180deg, #ffe39a, var(--color-amarillo));
+    linear-gradient(180deg, color-mix(in srgb, var(--color-amarillo), #fff 45%), var(--color-amarillo));
   color: var(--color-marino);
 }
 .boleto__hora {
@@ -1018,7 +1077,7 @@ svg {
 }
 .calendario__toldo {
   height: 36px;
-  background: repeating-linear-gradient(90deg, var(--color-rojo) 0 24px, #fff8ec 24px 48px);
+  background: repeating-linear-gradient(90deg, var(--color-rojo) 0 24px, #fff 24px 48px);
   -webkit-mask:
     radial-gradient(circle 12px at 12px 23px, #000 97%, #0000) 0 0 / 24px 100% repeat-x,
     linear-gradient(#000 0 0) 0 0 / 100% 23px no-repeat;
@@ -1051,7 +1110,7 @@ svg {
   height: 44px;
   border: 0;
   border-radius: 50%;
-  background: #fff1d6;
+  background: color-mix(in srgb, var(--color-amarillo), #fff 78%);
   color: var(--color-marino);
   cursor: pointer;
   transition:
@@ -1075,7 +1134,7 @@ svg {
   padding: 6px 0;
   font-weight: 800;
   font-size: 13px;
-  color: rgba(33, 58, 107, 0.6);
+  color: rgba(11, 70, 119, 0.6);
 }
 .calendario__semana span:last-child {
   color: var(--color-rojo);
@@ -1102,12 +1161,12 @@ svg {
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #ff7468, var(--color-rojo) 60%);
+  background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--color-rojo), #fff 30%), var(--color-rojo) 60%);
   color: #fff;
   font-weight: 800;
   box-shadow:
     0 4px 0 var(--color-rojo-oscuro),
-    0 0 0 4px #ffe6b0;
+    0 0 0 4px color-mix(in srgb, var(--color-amarillo), #fff 55%);
   animation: latido 1.8s ease-in-out infinite;
 }
 .dia__estrella {
@@ -1167,7 +1226,7 @@ svg {
   margin: 4px 0 0;
   font-size: 14px;
   line-height: 1.4;
-  color: rgba(33, 58, 107, 0.8);
+  color: rgba(11, 70, 119, 0.8);
 }
 .hoja__cerrar {
   display: grid;
@@ -1209,7 +1268,7 @@ svg {
 }
 .hoja__opcion--recomendada {
   border-color: var(--color-celeste);
-  background: #f1faff;
+  background: var(--color-fondo-celeste);
 }
 .hoja__icono {
   display: grid;
@@ -1231,7 +1290,7 @@ svg {
 .hoja__texto span {
   font-size: 13px;
   line-height: 1.35;
-  color: rgba(33, 58, 107, 0.75);
+  color: rgba(11, 70, 119, 0.75);
 }
 .hoja__sello {
   padding: 4px 8px;
@@ -1282,7 +1341,7 @@ svg {
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  background: #ffe1dc;
+  background: color-mix(in srgb, var(--color-rojo), #fff 86%);
   color: var(--color-rojo);
 }
 .lugar__direccion address {
@@ -1298,7 +1357,7 @@ svg {
 }
 .lugar__linea {
   font-size: 16px;
-  color: rgba(33, 58, 107, 0.85);
+  color: rgba(11, 70, 119, 0.85);
 }
 .lugar__escena {
   position: relative;
@@ -1309,18 +1368,18 @@ svg {
   position: absolute;
   bottom: 12%;
   z-index: 2;
-  height: 62%;
+  height: 60%;
 }
 .lugar__amigo--izq {
-  left: 9%;
+  left: 6%;
 }
 .lugar__amigo--der {
-  right: 9%;
+  right: 6%;
 }
 
 /* ---------- Confirmación ---------- */
 .confirmacion {
-  background: linear-gradient(180deg, var(--color-crema), #fdf0d8 50%, var(--color-crema));
+  background: linear-gradient(180deg, var(--color-fondo-lila) 0, var(--color-fondo-celeste) 180px);
 }
 .formulario {
   position: relative;
@@ -1336,7 +1395,7 @@ svg {
   content: "";
   position: absolute;
   inset: 8px;
-  border: 2px dashed rgba(88, 193, 240, 0.55);
+  border: 2px dashed rgba(91, 194, 231, 0.55);
   border-radius: 22px;
   pointer-events: none;
 }
@@ -1350,7 +1409,7 @@ svg {
   height: 52px;
   margin-left: -26px;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #ff7468, var(--color-rojo) 60%);
+  background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--color-rojo), #fff 30%), var(--color-rojo) 60%);
   box-shadow:
     0 4px 0 var(--color-rojo-oscuro),
     0 0 0 5px #fff;
@@ -1370,9 +1429,9 @@ svg {
   width: 100%;
   min-height: 54px;
   padding: 12px 16px;
-  border: 2.5px solid #bfe3f5;
+  border: 2.5px solid color-mix(in srgb, var(--color-celeste), #fff 50%);
   border-radius: 16px;
-  background: #f7fcff;
+  background: color-mix(in srgb, var(--color-fondo-celeste), #fff 55%);
   color: var(--color-marino);
   font: 700 17px var(--font-cuerpo);
   outline: none;
@@ -1382,7 +1441,7 @@ svg {
 }
 .campo__entrada:focus {
   border-color: var(--color-azul);
-  box-shadow: 0 0 0 4px rgba(47, 128, 217, 0.16);
+  box-shadow: 0 0 0 4px rgba(0, 136, 206, 0.16);
 }
 .campo__entrada[aria-invalid="true"] {
   border-color: var(--color-rojo);
@@ -1406,7 +1465,7 @@ svg {
   gap: 8px;
   min-height: 60px;
   padding: 10px 8px;
-  border: 2.5px solid #bfe3f5;
+  border: 2.5px solid color-mix(in srgb, var(--color-celeste), #fff 50%);
   border-radius: 18px;
   background: #fff;
   font-weight: 800;
@@ -1436,28 +1495,28 @@ svg {
   background: #fff;
 }
 .opcion--si[aria-checked="true"] {
-  border-color: #3e9a35;
+  border-color: color-mix(in srgb, var(--color-verde), #000 18%);
   background: var(--color-verde);
   color: #fff;
-  box-shadow: 0 4px 0 #3e8a33;
+  box-shadow: 0 4px 0 color-mix(in srgb, var(--color-verde), #000 28%);
 }
 .opcion--si[aria-checked="true"] .opcion__marca {
-  color: #3e9a35;
+  color: color-mix(in srgb, var(--color-verde), #000 18%);
 }
 .opcion--no[aria-checked="true"] {
-  border-color: #2368b5;
+  border-color: color-mix(in srgb, var(--color-azul), #000 18%);
   background: var(--color-azul);
   color: #fff;
-  box-shadow: 0 4px 0 #1f5c9f;
+  box-shadow: 0 4px 0 color-mix(in srgb, var(--color-azul), #000 28%);
 }
 .opcion--no[aria-checked="true"] .opcion__marca {
-  color: #2368b5;
+  color: color-mix(in srgb, var(--color-azul), #000 18%);
 }
 .formulario__error {
   margin: 14px 0 0;
   padding: 10px 12px;
   border-radius: 12px;
-  background: #ffe7e4;
+  background: var(--color-fondo-rosa);
   font-weight: 700;
   font-size: 15px;
   line-height: 1.4;
@@ -1488,11 +1547,11 @@ svg {
   border-radius: 50%;
   background: var(--color-verde);
   color: #fff;
-  box-shadow: 0 5px 0 #3e8a33;
+  box-shadow: 0 5px 0 color-mix(in srgb, var(--color-verde), #000 28%);
 }
 .gracias__icono--no {
   background: var(--color-azul);
-  box-shadow: 0 5px 0 #1f5c9f;
+  box-shadow: 0 5px 0 color-mix(in srgb, var(--color-azul), #000 28%);
 }
 .gracias__texto {
   margin: 0;
@@ -1535,7 +1594,7 @@ svg {
   font-size: clamp(44px, 13.4vw, 60px);
   line-height: 1;
   color: var(--color-rojo);
-  text-shadow: 0 4px 0 rgba(185, 47, 39, 0.18);
+  text-shadow: 0 4px 0 rgba(176, 22, 26, 0.18);
 }
 .despedida__mensaje {
   display: block;
@@ -1559,11 +1618,11 @@ svg {
 }
 .despedida__grupo {
   position: absolute;
-  left: 50%;
-  bottom: 10%;
+  left: 3%;
+  right: 3%;
+  bottom: 7%;
   z-index: 2;
-  height: 78%;
-  transform: translateX(-50%);
+  height: 86%;
 }
 .despedida__firma {
   margin-top: 22px;
@@ -1592,18 +1651,18 @@ svg {
   height: 58px;
   border: 3px solid #fff;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #ff7468, var(--color-rojo) 60%, var(--color-rojo-oscuro));
+  background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--color-rojo), #fff 30%), var(--color-rojo) 60%, var(--color-rojo-oscuro));
   color: #fff;
   cursor: pointer;
   box-shadow:
-    0 8px 22px rgba(185, 47, 39, 0.38),
-    0 0 0 5px rgba(232, 68, 58, 0.16);
+    0 8px 22px rgba(176, 22, 26, 0.38),
+    0 0 0 5px rgba(230, 35, 37, 0.16);
 }
 .boton-musica.is-sonando::after {
   content: "";
   position: absolute;
   inset: -7px;
-  border: 2.5px solid rgba(232, 68, 58, 0.55);
+  border: 2.5px solid rgba(230, 35, 37, 0.55);
   border-radius: 50%;
   animation: onda 2.2s ease-out infinite;
   pointer-events: none;
@@ -1648,6 +1707,35 @@ svg {
   }
   50% {
     transform: scaleY(1);
+  }
+}
+
+/* ---------- Laptop y PC: telón de circo a los lados ---------- */
+.telones {
+  display: none;
+}
+@media (min-width: 700px) {
+  .telones {
+    display: block;
+  }
+  .telon {
+    position: fixed;
+    top: 0;
+    z-index: 55;
+    width: min(300px, calc((100vw - 480px) / 2 - 28px));
+    height: 100vh;
+    pointer-events: none;
+    filter: drop-shadow(0 0 18px rgba(80, 12, 10, 0.3));
+  }
+  .telon--izq {
+    left: 0;
+  }
+  .telon--der {
+    right: 0;
+    transform: scaleX(-1);
+  }
+  .fondo-escritorio {
+    padding: 0;
   }
 }
 

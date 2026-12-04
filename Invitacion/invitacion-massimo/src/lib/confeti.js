@@ -3,7 +3,7 @@ import confetti from 'canvas-confetti'
 import config from '../config.js'
 
 const c = config.colores
-const COLORES = [c.rojo, c.amarillo, c.azul, c.verde, c.naranja, c.celeste, '#ffffff']
+const COLORES = [c.rojo, c.amarillo, c.azul, c.verde, c.naranja, c.celeste, c.rosa, c.morado, '#ffffff']
 const BASE = {
   colors: COLORES,
   shapes: ['circle', 'square', 'star'],

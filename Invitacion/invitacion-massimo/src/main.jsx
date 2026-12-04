@@ -5,21 +5,10 @@ import './index.css'
 import config from './config.js'
 import App from './App.jsx'
 
-// Los colores del archivo de configuración alimentan los estilos.
+// Los colores del archivo de configuración alimentan los estilos (rojoOscuro -> --color-rojo-oscuro).
 const raiz = document.documentElement.style
-const mapa = {
-  crema: '--color-crema',
-  rojo: '--color-rojo',
-  rojoOscuro: '--color-rojo-oscuro',
-  marino: '--color-marino',
-  azul: '--color-azul',
-  celeste: '--color-celeste',
-  amarillo: '--color-amarillo',
-  naranja: '--color-naranja',
-  verde: '--color-verde',
-}
-Object.entries(mapa).forEach(([clave, variable]) => {
-  if (config.colores[clave]) raiz.setProperty(variable, config.colores[clave])
+Object.entries(config.colores).forEach(([clave, valor]) => {
+  raiz.setProperty(`--color-${clave.replace(/[A-Z]/g, (l) => '-' + l.toLowerCase())}`, valor)
 })
 
 createRoot(document.getElementById('root')).render(

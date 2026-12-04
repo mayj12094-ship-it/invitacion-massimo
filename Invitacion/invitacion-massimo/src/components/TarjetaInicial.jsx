@@ -53,11 +53,11 @@ function Solapa() {
       </defs>
       <g clipPath="url(#solapa-forma)">
         {Array.from({ length: 12 }, (_, i) => (
-          <rect key={i} x={i * 25} y="0" width="25.5" height="112" fill={i % 2 ? '#FFF8EC' : c.rojo} />
+          <rect key={i} x={i * 25} y="0" width="25.5" height="112" fill={i % 2 ? '#FFFFFF' : c.rojo} />
         ))}
         <rect width="300" height="112" fill="url(#solapa-luz)" />
       </g>
-      <path d="M1 1 150 109 299 1" fill="none" stroke="#F2B640" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M1 1 150 109 299 1" fill="none" stroke="#F5B800" strokeWidth="4" strokeLinejoin="round" />
     </svg>
   )
 }
@@ -83,6 +83,7 @@ export default function TarjetaInicial({ onTocar, onAbrir }) {
       aria-labelledby="tarjeta-titulo"
       exit={{ opacity: 0, scale: 1.08, transition: { duration: 0.7, ease: [0.4, 0, 0.2, 1] } }}
     >
+      <div className="tarjeta-inicial__escenario" aria-hidden="true">
       <ConfetiFondo semilla={11} cantidad={22} />
       <BanderinesEsquinas arriba={-8} />
       <NubeF s={{ top: '13%', left: '-4%' }} ancho={96} />
@@ -94,6 +95,10 @@ export default function TarjetaInicial({ onTocar, onAbrir }) {
       <SerpentinaF s={{ top: '38%', right: '3%' }} tam={26} color={c.rojo} giro={12} />
       <SerpentinaF s={{ top: '62%', left: '2%' }} tam={24} color={c.azul} giro={-18} />
       <GloboF s={{ top: '58%', right: '4%' }} ancho={40} color={c.azul} retraso={-2} />
+      <div className="tarjeta-inicial__suelo">
+        <Pasto />
+      </div>
+      </div>
 
       <div className="tarjeta-inicial__contenido">
         <motion.p
@@ -185,9 +190,6 @@ export default function TarjetaInicial({ onTocar, onAbrir }) {
         </motion.p>
       </div>
 
-      <div className="tarjeta-inicial__suelo">
-        <Pasto />
-      </div>
     </motion.div>
   )
 }

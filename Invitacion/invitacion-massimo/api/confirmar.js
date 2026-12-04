@@ -10,11 +10,21 @@
 
 const TABLA = 'confirmaciones'
 
+// Busca la variable por su nombre exacto o con un prefijo (p. ej. STORAGE_SUPABASE_URL).
+function buscar(...nombres) {
+  for (const n of nombres) if (process.env[n]) return process.env[n]
+  const claves = Object.keys(process.env)
+  for (const n of nombres) {
+    const k = claves.find((c) => c.endsWith(`_${n}`) && process.env[c])
+    if (k) return process.env[k]
+  }
+  return ''
+}
+
 function entorno() {
-  const url = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL || process.env.VITE_SUPABASE_URL
-  const clave =
-    process.env.SUPABASE_SECRET_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_SERVICE_KEY
-  return { url: url ? url.replace(/\/+$/, '') : '', clave: clave || '' }
+  const url = buscar('SUPABASE_URL', 'NEXT_PUBLIC_SUPABASE_URL', 'VITE_SUPABASE_URL')
+  const clave = buscar('SUPABASE_SECRET_KEY', 'SUPABASE_SERVICE_ROLE_KEY', 'SUPABASE_SERVICE_KEY')
+  return { url: url.replace(/\/+$/, ''), clave }
 }
 
 function leerCuerpo(req) {

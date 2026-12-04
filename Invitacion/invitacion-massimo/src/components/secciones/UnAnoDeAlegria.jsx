@@ -33,10 +33,10 @@ export default function UnAnoDeAlegria() {
           <Pasto />
         </div>
         <div className="alegria__uno decor">
-          <GloboNumero ancho={64} className="anim-globo" />
+          <GloboNumero ancho={52} className="anim-globo" />
         </div>
         <div className="alegria__grupo">
-          <Personaje espacio="alegria" animacion="flotar-suave" />
+          <Personaje espacio="alegria" animacion="flotar-suave" llenar />
         </div>
       </div>
     </section>

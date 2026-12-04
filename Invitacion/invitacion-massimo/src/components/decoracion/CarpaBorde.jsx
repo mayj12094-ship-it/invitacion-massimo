@@ -1,5 +1,5 @@
 import { useId } from 'react'
-import { P, idSvg, oscurecer } from '../../lib/color.js'
+import { P, aclarar, idSvg, oscurecer } from '../../lib/color.js'
 
 // Borde superior de carpa de circo: franjas, cenefa ondulada, cordón y esferas doradas.
 export default function CarpaBorde({ franjas = 10, className = '', style }) {
@@ -19,22 +19,22 @@ export default function CarpaBorde({ franjas = 10, className = '', style }) {
       <defs>
         <linearGradient id={`${id}r`} x1="0" x2="1" y1="0" y2="0">
           <stop offset="0" stopColor={oscurecer(P.rojo, 0.16)} />
-          <stop offset="0.5" stopColor="#F45A4F" />
+          <stop offset="0.5" stopColor={aclarar(P.rojo, 0.18)} />
           <stop offset="1" stopColor={oscurecer(P.rojo, 0.16)} />
         </linearGradient>
         <linearGradient id={`${id}b`} x1="0" x2="1" y1="0" y2="0">
-          <stop offset="0" stopColor="#EFE3D0" />
+          <stop offset="0" stopColor="#EDE6DA" />
           <stop offset="0.5" stopColor="#FFFFFF" />
-          <stop offset="1" stopColor="#EFE3D0" />
+          <stop offset="1" stopColor="#EDE6DA" />
         </linearGradient>
         <linearGradient id={`${id}o`} x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stopColor="#FFE08A" />
-          <stop offset="1" stopColor="#E3A12A" />
+          <stop offset="0" stopColor="#FFE680" />
+          <stop offset="1" stopColor="#E6A800" />
         </linearGradient>
         <radialGradient id={`${id}e`} cx="0.35" cy="0.3" r="0.8">
-          <stop offset="0" stopColor="#FFF4C4" />
-          <stop offset="0.5" stopColor="#F7C14A" />
-          <stop offset="1" stopColor="#C9861E" />
+          <stop offset="0" stopColor="#FFF6C2" />
+          <stop offset="0.5" stopColor="#FFCD00" />
+          <stop offset="1" stopColor="#C99400" />
         </radialGradient>
         <linearGradient id={`${id}s`} x1="0" x2="0" y1="0" y2="1">
           <stop offset="0" stopColor="#000" stopOpacity="0.18" />
@@ -72,7 +72,7 @@ export default function CarpaBorde({ franjas = 10, className = '', style }) {
         />
       ))}
       <path d={`M0 56H${ancho}`} stroke={`url(#${id}o)`} strokeWidth="7" />
-      <path d={`M0 56H${ancho}`} stroke="#C9861E" strokeWidth="1.6" strokeDasharray="5 5" opacity="0.7" />
+      <path d={`M0 56H${ancho}`} stroke="#C99400" strokeWidth="1.6" strokeDasharray="5 5" opacity="0.7" />
       {Array.from({ length: franjas + 1 }, (_, i) => (
         <circle key={`b${i}`} cx={i * 40} cy="58" r="6" fill={`url(#${id}e)`} />
       ))}

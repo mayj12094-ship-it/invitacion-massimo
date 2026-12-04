@@ -11,6 +11,7 @@ import Lugar from './components/secciones/Lugar.jsx'
 import Confirmacion from './components/secciones/Confirmacion.jsx'
 import Despedida from './components/secciones/Despedida.jsx'
 import { useMusica } from './lib/musica.js'
+import Telon from './components/decoracion/Telon.jsx'
 import { prepararBaseArtifact } from './lib/confirmaciones.js'
 
 export default function App() {
@@ -55,6 +56,12 @@ export default function App() {
       </div>
 
       <AnimatePresence>{!abierta && <TarjetaInicial key="tarjeta" onTocar={alTocar} onAbrir={alAbrir} />}</AnimatePresence>
+
+      {/* En laptop y PC la invitación queda enmarcada por un telón de circo. */}
+      <div className="telones" aria-hidden="true">
+        <Telon lado="izq" />
+        <Telon lado="der" />
+      </div>
 
       {abierta && musica.disponible && <BotonMusica sonando={musica.sonando} onAlternar={musica.alternar} />}
     </MotionConfig>

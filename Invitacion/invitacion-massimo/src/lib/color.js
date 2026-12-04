@@ -23,7 +23,7 @@ export const aclarar = (color, t = 0.4) => mezclar(color, '#ffffff', t)
 export const oscurecer = (color, t = 0.25) => mezclar(color, '#000000', t)
 
 export const P = config.colores
-export const coloresFiesta = [P.rojo, P.amarillo, P.azul, P.verde, P.naranja, P.celeste]
+export const coloresFiesta = [P.rojo, P.amarillo, P.azul, P.verde, P.naranja, P.celeste, P.rosa, P.morado]
 
 // Identificador seguro para usar en ids de SVG a partir de useId().
 export const idSvg = (id) => 'i' + id.replace(/[^a-zA-Z0-9_-]/g, '')

@@ -2,7 +2,7 @@ import { P } from '../../lib/color.js'
 
 // Arcoíris de bandas suaves (los extremos se esconden detrás de nubes).
 export default function Arcoiris({ className = '', style }) {
-  const bandas = [P.rojo, P.naranja, P.amarillo, P.verde, P.azul, '#7B61D1']
+  const bandas = [P.rojo, P.naranja, P.amarillo, P.verde, P.azul, P.morado]
   return (
     <svg className={className} style={style} viewBox="0 0 320 168" aria-hidden="true" focusable="false">
       {bandas.map((color, i) => {

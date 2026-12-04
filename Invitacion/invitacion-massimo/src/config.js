@@ -110,84 +110,97 @@ const config = {
   },
 
   /* ---------- Imágenes de Plim Plim y sus amigos ----------
-     Copia tus PNG (fondo transparente) en public/imagenes/ con estos nombres.
+     Copia tus GIF animados (o PNG / WebP) con fondo transparente en public/imagenes/
+     con estos nombres. Si subes la versión .png o .webp con el mismo nombre, también funciona.
      Si un archivo falta, se ve un espacio provisional con su nombre y medidas.
      Para no usar un espacio, cambia su archivo a null.
      Puedes repetir el mismo archivo en varios espacios. */
   imagenes: {
     carpeta: 'imagenes',
-    mostrarEspaciosVacios: true,
+    mostrarEspaciosVacios: false,
     espacios: {
       tarjeta: {
-        archivo: 'tarjeta-plim-plim.png',
-        ancho: 900,
-        alto: 1100,
+        archivo: 'tarjeta-plim-plim.webp',
+        ancho: 621,
+        alto: 665,
         nombre: 'Plim Plim',
         uso: 'Tarjeta inicial: se toca para abrir',
       },
       portada: {
-        archivo: 'portada-plim-plim.png',
-        ancho: 1000,
-        alto: 1250,
+        archivo: 'portada-plim-plim.webp',
+        ancho: 729,
+        alto: 1100,
         nombre: 'Plim Plim',
         uso: 'Portada: protagonista',
       },
       portadaAmigo: {
-        archivo: 'portada-amigo.png',
-        ancho: 600,
-        alto: 600,
+        archivo: 'portada-amigo.webp',
+        ancho: 590,
+        alto: 700,
         nombre: 'Amigo de Plim Plim',
         uso: 'Portada: acompañante',
       },
       alegria: {
-        archivo: 'alegria-grupo.png',
-        ancho: 1400,
-        alto: 1000,
+        archivo: 'alegria-grupo.webp',
+        ancho: 706,
+        alto: 317,
         nombre: 'Plim Plim y sus amigos',
         uso: 'Un año de alegría',
       },
       festejar: {
-        archivo: 'festejar-plim-plim.png',
-        ancho: 900,
+        archivo: 'festejar-plim-plim.webp',
+        ancho: 710,
         alto: 1000,
         nombre: 'Plim Plim',
         uso: 'Es hora de festejar: frente a la carpa',
       },
       lugarAmigo1: {
-        archivo: 'lugar-amigo-1.png',
-        ancho: 700,
-        alto: 800,
+        archivo: 'lugar-amigo-1.webp',
+        ancho: 784,
+        alto: 900,
         nombre: 'Amigo de Plim Plim',
         uso: 'Lugar de la fiesta: izquierda',
       },
       lugarAmigo2: {
-        archivo: 'lugar-amigo-2.png',
-        ancho: 700,
-        alto: 800,
+        archivo: 'lugar-amigo-2.webp',
+        ancho: 800,
+        alto: 900,
         nombre: 'Amigo de Plim Plim',
         uso: 'Lugar de la fiesta: derecha',
       },
       despedida: {
-        archivo: 'despedida-grupo.png',
-        ancho: 1400,
-        alto: 1000,
+        archivo: 'despedida-grupo.webp',
+        ancho: 1299,
+        alto: 1086,
         nombre: 'Plim Plim y sus amigos',
         uso: 'Despedida',
       },
     },
   },
 
-  /* ---------- Colores de la temática ---------- */
+  /* ---------- Colores de la temática (paleta Plim Plim) ---------- */
   colores: {
-    crema: '#FFF6E3',
-    rojo: '#E8443A',
-    rojoOscuro: '#B92F27',
-    marino: '#213A6B',
-    azul: '#2F80D9',
-    celeste: '#58C1F0',
-    amarillo: '#FFC93C',
-    naranja: '#FF8A3D',
-    verde: '#5DB84A',
+    crema: '#FFF8D6', // fondo principal
+    rojo: '#E62325',
+    rojoOscuro: '#B0161A',
+    marino: '#0B4677', // texto (azul profundo derivado de #0088CE)
+    azul: '#0088CE',
+    celeste: '#5BC2E7',
+    amarillo: '#FFCD00',
+    naranja: '#FF7A00',
+    verde: '#4CAF50',
+    verdeClaro: '#8BC34A',
+    rosa: '#E91E63',
+    rosaClaro: '#F48FB1',
+    morado: '#8E44AD',
+    lila: '#BA68C8',
+    cafe: '#8D5524',
+    piel: '#FFE0BD',
+    fondoCeleste: '#DDF3FC',
+    fondoAmarillo: '#FFF8D6',
+    fondoRosa: '#FCE4EC',
+    fondoVerde: '#E8F5E9',
+    fondoLila: '#F3E5F5',
   },
 
   /* ---------- Confirmaciones de asistencia ----------

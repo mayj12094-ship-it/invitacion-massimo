@@ -9,7 +9,7 @@ export default function Banderines({
   p0,
   p1,
   p2,
-  colores = [P.rojo, P.amarillo, P.azul],
+  colores = [P.rojo, P.amarillo, P.azul, P.verde],
   className = '',
   style,
 }) {
@@ -45,13 +45,13 @@ export default function Banderines({
       focusable="false"
       overflow="visible"
     >
-      <path d={`M${a[0]} ${a[1]}Q${b[0]} ${b[1]} ${z[0]} ${z[1]}`} fill="none" stroke="#C8923A" strokeWidth="2.4" />
+      <path d={`M${a[0]} ${a[1]}Q${b[0]} ${b[1]} ${z[0]} ${z[1]}`} fill="none" stroke={P.cafe} strokeWidth="2.4" />
       {banderas.map((f, i) => (
         <g key={i} transform={`translate(${f.x.toFixed(1)} ${f.y.toFixed(1)}) rotate(${f.g.toFixed(1)})`}>
           <path d="M-15 1 15 1 0 31z" fill={f.color} stroke={f.color} strokeWidth="3" strokeLinejoin="round" />
           <path d="M0 1 15 1 0 31z" fill="#000" opacity="0.1" />
           <path d="M-10.5 4h7l-3.6 9z" fill={aclarar(f.color, 0.7)} opacity="0.6" />
-          <circle cx="0" cy="1.5" r="2.2" fill="#C8923A" />
+          <circle cx="0" cy="1.5" r="2.2" fill={P.cafe} />
         </g>
       ))}
     </svg>

@@ -10,26 +10,24 @@ Todo está en **`src/config.js`**: nombre, fecha y hora (`2026-12-20T18:00:00-05
 
 ## 2. Imágenes de Plim Plim y sus amigos
 
-Copia tus PNG con fondo transparente en **`public/imagenes/`** con estos nombres exactos. Mientras falte alguno, la página muestra un espacio provisional con su nombre y medidas.
+Las 8 imágenes ya están en **`public/imagenes/`** (formato WebP con fondo transparente, recortadas y aligeradas):
 
-| Archivo | Medida recomendada | Sección | Qué poner |
-|---|---|---|---|
-| `tarjeta-plim-plim.png` | 900 × 1100 px | Tarjeta inicial | Plim Plim de cuerpo entero, saludando (es el que se toca para abrir) |
-| `portada-plim-plim.png` | 1000 × 1250 px | Portada | Plim Plim protagonista, pose alegre, de cuerpo entero |
-| `portada-amigo.png` | 600 × 600 px | Portada | Un amigo pequeño que acompaña a Plim Plim (va a la izquierda) |
-| `alegria-grupo.png` | 1400 × 1000 px | ¡Un año de alegría! | Plim Plim y sus amigos juntos (horizontal) |
-| `festejar-plim-plim.png` | 900 × 1000 px | ¡Es hora de festejar! | Plim Plim junto a la carpa del circo |
-| `lugar-amigo-1.png` | 700 × 800 px | Lugar de la fiesta (izquierda) | Un amigo de Plim Plim |
-| `lugar-amigo-2.png` | 700 × 800 px | Lugar de la fiesta (derecha) | Otro amigo de Plim Plim |
-| `despedida-grupo.png` | 1400 × 1000 px | Despedida | Plim Plim y sus amigos en grupo, celebrando |
+| Archivo | Sección |
+|---|---|
+| `tarjeta-plim-plim.webp` | Tarjeta inicial (se toca para abrir) |
+| `portada-plim-plim.webp` | Portada, Plim Plim protagonista |
+| `portada-amigo.webp` | Portada, amigo a la izquierda |
+| `alegria-grupo.webp` | ¡Un año de alegría! |
+| `festejar-plim-plim.webp` | ¡Es hora de festejar! (frente a la carpa) |
+| `lugar-amigo-1.webp` | Lugar de la fiesta, izquierda |
+| `lugar-amigo-2.webp` | Lugar de la fiesta, derecha |
+| `despedida-grupo.webp` | Despedida |
 
-Consejos: personajes de cuerpo entero con los pies en el borde inferior de la imagen, sin recortar, y archivos de menos de 400 KB (puedes comprimirlos en tinypng.com). Puedes repetir un mismo archivo en varios espacios cambiando el nombre en `config.js`; para no usar un espacio, pon `archivo: null`. Antes de compartir, cambia `mostrarEspaciosVacios` a `false`.
-
-Usa solo imágenes y música de Plim Plim que tengas permiso de utilizar.
+Para cambiar una imagen, sube otra con el **mismo nombre** a esa carpeta. Si quieres usar un GIF animado, súbelo con el mismo nombre terminado en `.gif` y borra el `.webp` de ese espacio (o cambia el nombre en `src/config.js`). La invitación acepta GIF, PNG y WebP.
 
 ## 3. Música
 
-Reemplaza **`public/musica/cancion.mp3`** por tu canción (mismo nombre, formato MP3). Suena al abrir la tarjeta, se repite en bucle y se pausa con el botón flotante. Si la canción tiene una introducción larga, ajusta `musica.inicioSegundos` en `config.js`. La pista incluida es una melodía provisional original.
+La canción está en **`public/musica/cancion.mp3`** (volumen nivelado). Para cambiarla, sube otro MP3 con ese mismo nombre. Suena al abrir la tarjeta, se repite en bucle y se pausa con el botón flotante. Si una canción tiene una introducción larga, ajusta `musica.inicioSegundos` en `config.js`.
 
 ## 4. Base de datos de confirmaciones (Supabase)
 

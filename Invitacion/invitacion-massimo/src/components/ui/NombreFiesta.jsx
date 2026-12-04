@@ -1,7 +1,7 @@
 import config from '../../config.js'
 
 const c = config.colores
-const COLORES = [c.rojo, c.azul, c.amarillo, c.verde, c.naranja, c.celeste]
+const COLORES = [c.rojo, c.azul, c.amarillo, c.verde, c.naranja, c.morado, c.celeste]
 const GIROS = [-5, 4, -3, 5, -4, 3, -2]
 
 // Nombre del cumpleañero con letras de colores tipo globo, borde blanco y relieve.
